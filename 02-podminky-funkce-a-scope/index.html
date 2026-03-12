@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Podmínky, funkce a scope</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Podmínky, funkce a scope</h1>
+      <p>
+        Jednoduché rozhodování pomocí <code>if</code>, funkce a ukázka lokální
+        proměnné.
+      </p>
+
+      <section class="card">
+        <label for="score">Počet bodů v testu</label>
+        <input id="score" type="range" min="0" max="100" value="72" />
+        <p>Aktuální hodnota: <strong id="score-value">72</strong></p>
+      </section>
+
+      <section class="card">
+        <h2>Vyhodnocení</h2>
+        <p id="result"></p>
+        <p id="scope-note" class="note"></p>
+      </section>
+    </main>
+  </body>
+</html>

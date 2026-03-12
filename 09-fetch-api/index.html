@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch API</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Fetch API</h1>
+      <p>
+        Načtení dat ze vzdáleného API pomocí <code>fetch()</code>,
+        <code>await</code> a zpracování JSON odpovědi.
+      </p>
+
+      <section class="card">
+        <button id="load-post">Načíst ukázkový příspěvek</button>
+      </section>
+
+      <section class="card">
+        <h2>Odpověď serveru</h2>
+        <p id="status">Stiskni tlačítko pro načtení dat.</p>
+        <h3 id="post-title"></h3>
+        <p id="post-body"></p>
+      </section>
+    </main>
+  </body>
+</html>

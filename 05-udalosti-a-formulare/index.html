@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Události a formuláře</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Události a formuláře</h1>
+      <p>
+        Reakce na událost <code>submit</code>, čtení dat z formuláře a základní
+        validace.
+      </p>
+
+      <form id="signup-form" class="card example-form">
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="student@example.com"
+          />
+        </div>
+
+        <div class="field">
+          <label for="course">Kurz</label>
+          <select id="course" name="course">
+            <option value="javascript">JavaScript</option>
+            <option value="css">CSS</option>
+            <option value="bootstrap">Bootstrap</option>
+          </select>
+        </div>
+
+        <button type="submit">Odeslat</button>
+      </form>
+
+      <section class="card">
+        <h2>Stav formuláře</h2>
+        <p id="message">Formulář zatím nebyl odeslaný.</p>
+      </section>
+    </main>
+  </body>
+</html>

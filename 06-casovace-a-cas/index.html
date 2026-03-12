@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Časovače a práce s časem</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Časovače a práce s časem</h1>
+      <p>
+        Použití <code>setInterval()</code>, <code>clearInterval()</code>,
+        <code>Date</code> a formátování času.
+      </p>
+
+      <section class="card">
+        <p>Aktuální čas: <strong id="clock">--:--:--</strong></p>
+        <p>Počet tiknutí: <strong id="tick-count">0</strong></p>
+        <div class="actions">
+          <button id="start">Spustit</button>
+          <button id="stop">Zastavit</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

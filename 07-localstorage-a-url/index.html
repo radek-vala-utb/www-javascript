@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LocalStorage a URL API</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>LocalStorage a URL API</h1>
+      <p>
+        Uložení jednoduché hodnoty do prohlížeče a čtení parametrů z adresy.
+      </p>
+
+      <section class="card">
+        <form class="example-form" action="#" method="get">
+          <div class="field">
+            <label for="theme">Oblíbené téma</label>
+            <input id="theme" type="text" placeholder="např. DOM" />
+          </div>
+
+          <div class="actions">
+            <button id="save-theme" type="button">Uložit do LocalStorage</button>
+            <button id="clear-theme" type="button" class="secondary">
+              Smazat z LocalStorage
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Výstup</h2>
+        <p id="storage-output"></p>
+        <p id="url-output"></p>
+      </section>
+    </main>
+  </body>
+</html>

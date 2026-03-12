@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM: výběr a manipulace</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>DOM: výběr a manipulace</h1>
+      <p>
+        Práce s <code>querySelector()</code>, <code>textContent</code>,
+        <code>classList</code> a vytvářením nových prvků.
+      </p>
+
+      <section class="toolbar card">
+        <button id="change-title">Změnit nadpis</button>
+        <button id="toggle-theme">Přepnout zvýraznění</button>
+        <button id="add-item">Přidat položku</button>
+      </section>
+
+      <section class="card">
+        <h2 id="lesson-title">Původní název lekce</h2>
+        <ul id="topic-list">
+          <li>Vyhledání prvku</li>
+          <li>Změna textu</li>
+          <li>Přidání CSS třídy</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
